@@ -6,4 +6,4 @@
 - **## How Is It Used**
 - **## Challenges**
 - **## What Next**
-- **## Acknowledgments**# My-ai-project
+- **## Acknowledgments**
